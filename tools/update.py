@@ -2,7 +2,8 @@
 
 Run after adding, changing or removing a test file:  python tools/update.py
 
-- Fills in each file's size and SHA-256 in files.json.
+- Fills in each file's size and SHA-256 in files.json. A TextBundle folder is one
+  entry: its total size, and a SHA-256 over each file's path and SHA-256, sorted.
 - Fails if a test file isn't listed in files.json, or a listed file is missing.
 - Rewrites the tables between the <!-- files --> markers.
 """
@@ -19,8 +20,21 @@ NOT_TEST_FILES = {
     'README.md', 'LICENSE', 'files.json', '.gitattributes', '.gitignore',
     'tools/update.py', 'large/README.md', 'merge/README.md',
     'edge-cases/read-only/make-read-only.ps1', 'edge-cases/read-only/make-read-only.sh',
+    'imports/textbundle/make-textbundles.py',
 }
 IGNORED_DIRS = {'.git', 'merge-demo', '.merge-demo-src', '__pycache__'}
+
+
+# Folders that are one document, such as a TextBundle, are listed as a single entry.
+PACKAGE_SUFFIXES = ('.textbundle',)
+
+
+def package_of(rel):
+    parts = rel.split('/')
+    for i, part in enumerate(parts[:-1]):
+        if part.endswith(PACKAGE_SUFFIXES):
+            return '/'.join(parts[:i + 1])
+    return None
 
 
 def test_files():
@@ -28,7 +42,21 @@ def test_files():
         if path.is_file() and not IGNORED_DIRS.intersection(path.relative_to(ROOT).parts):
             rel = path.relative_to(ROOT).as_posix()
             if rel not in NOT_TEST_FILES:
-                yield rel
+                yield package_of(rel) or rel
+
+
+def measure(path):
+    """Size and SHA-256 of a file; for a package folder, its total size and a hash over
+    each file's relative path and SHA-256, sorted."""
+    if path.is_file():
+        data = path.read_bytes()
+        return len(data), hashlib.sha256(data).hexdigest()
+    lines, size = [], 0
+    for f in sorted(p for p in path.rglob('*') if p.is_file()):
+        data = f.read_bytes()
+        size += len(data)
+        lines.append(f'{f.relative_to(path).as_posix()}\0{hashlib.sha256(data).hexdigest()}\n')
+    return size, hashlib.sha256(''.join(lines).encode('utf-8')).hexdigest()
 
 
 def size_text(size):
@@ -67,9 +95,7 @@ def main():
         sys.exit('\n'.join(problems))
 
     for e in catalog['files']:
-        data = (ROOT / e['path']).read_bytes()
-        e['size'] = len(data)
-        e['sha256'] = hashlib.sha256(data).hexdigest()
+        e['size'], e['sha256'] = measure(ROOT / e['path'])
     CATALOG.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + '\n',
                        encoding='utf-8', newline='\n')
 

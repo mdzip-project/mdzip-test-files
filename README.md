@@ -9,6 +9,7 @@ These aren't the official conformance tests. Those are in [`mdzip-spec/fixtures`
 Clone the repository, or download single files from the table below. [`files.json`](files.json) lists every file with its size and SHA-256, for tools that fetch or check them.
 
 - **Read-only files:** Git doesn't keep the read-only flag. After cloning, run [`edge-cases/read-only/make-read-only.ps1`](edge-cases/read-only/make-read-only.ps1) on Windows or [`make-read-only.sh`](edge-cases/read-only/make-read-only.sh) elsewhere.
+- **TextBundle samples** are built by [`imports/textbundle/make-textbundles.py`](imports/textbundle/make-textbundles.py), which lists what each one tests.
 - **Merge demo:** [`merge/make-merge-demo.py`](merge/make-merge-demo.py) builds a Git repository stopped mid-merge. See [`merge/README.md`](merge/README.md).
 - **Large files** are release downloads, not stored in the repository. See [`large/README.md`](large/README.md).
 
@@ -44,6 +45,13 @@ Clone the repository, or download single files from the table below. [`files.jso
 | [`edge-cases/read-only/ro_title.mdz`](edge-cases/read-only/ro_title.mdz) | 148 bytes | Read-only copy of savetest.mdz. Saving must not silently fail or overwrite it; the app should say it is read-only or offer Save As. Run the script in this folder after cloning to make it read-only. | Kyle White (MDZip project), CC0 |
 | [`edge-cases/read-only/savetest.mdz`](edge-cases/read-only/savetest.mdz) | 148 bytes | A one-file archive with no manifest, writable, for comparison with the read-only copies. Its heading is escaped (\# Hi there), so it shows as text. | Kyle White (MDZip project), CC0 |
 | [`imports/wflixu/test-rust.mdz`](imports/wflixu/test-rust.mdz) | 642 bytes | An .mdz in the wflixu/mdz format (a different format with the same extension). | Kyle White (MDZip project), CC0 |
+| [`imports/textbundle/Weekend Bread.textbundle`](imports/textbundle/Weekend%20Bread.textbundle) | 5.5 KB | TextBundle: a plain note with headings, lists, a quote, a link and one image. | Kyle White (MDZip project), CC0 |
+| [`imports/textbundle/Weekend Bread.textpack`](imports/textbundle/Weekend%20Bread.textpack) | 5.4 KB | The same note as a TextPack (zipped TextBundle). | Kyle White (MDZip project), CC0 |
+| [`imports/textbundle/Bear Features.textbundle`](imports/textbundle/Bear%20Features.textbundle) | 996 bytes | TextBundle using Bear's own Markdown: #tags (nested and multi-word), ==highlights==, to-dos, [[wiki links]], a table, a footnote and a hard line break. No images. | Kyle White (MDZip project), CC0 |
+| [`imports/textbundle/Bear Features.textpack`](imports/textbundle/Bear%20Features.textpack) | 949 bytes | The same note as a TextPack. | Kyle White (MDZip project), CC0 |
+| [`imports/textbundle/Garden Plan.textbundle`](imports/textbundle/Garden%20Plan.textbundle) | 44.7 KB | TextBundle with awkward file names (spaces, brackets, an accent, an en dash, an emoji), a PDF and a CSV attachment, links written with angle brackets and in %-encoded form, and a link to a missing image that should be reported. | Kyle White (MDZip project), CC0 |
+| [`imports/textbundle/Garden Plan.textpack`](imports/textbundle/Garden%20Plan.textpack) | 24.9 KB | The same note as a TextPack. | Kyle White (MDZip project), CC0 |
+| [`imports/textbundle/Odd Names.textpack`](imports/textbundle/Odd%20Names.textpack) | 5.1 KB | TextPack only: picture names with ? and :, which Windows can't use for files. Converting must rename them and update the links. | Kyle White (MDZip project), CC0 |
 | [`imports/epub/joseph-conrad_short-fiction.epub`](imports/epub/joseph-conrad_short-fiction.epub) | 1.5 MB | EPUB import: a large, well-formed EPUB 3 book. | Standard Ebooks (standardebooks.org), CC0; texts public domain in the US |
 | [`apps/solomd/fileinfoentry.mdz`](apps/solomd/fileinfoentry.mdz) | 20.2 KB | An archive written by SoloMD, with 9 pasted images. | Kyle White (MDZip project), CC0; the images are logos and icons owned by their makers |
 | [`apps/solomd/export-note.mdz`](apps/solomd/export-note.mdz) | 6.1 KB | A note exported by SoloMD with an image. | Kyle White (MDZip project), CC0; the image is the Obsidian logo |

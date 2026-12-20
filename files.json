@@ -218,6 +218,62 @@
       "sha256": "fdd9d491152a02db87e50a8e336b610df75586d04349fe99b82957a991b1c295"
     },
     {
+      "path": "imports/textbundle/Weekend Bread.textbundle",
+      "tests": "TextBundle: a plain note with headings, lists, a quote, a link and one image.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 5495,
+      "sha256": "51714cff9c6cdf4a613e1185e38cf5f8c81dff8b4956d8db1c215466360075a3"
+    },
+    {
+      "path": "imports/textbundle/Weekend Bread.textpack",
+      "tests": "The same note as a TextPack (zipped TextBundle).",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 5443,
+      "sha256": "507ebc1588e5a0dfae7f5e2b77779c22f0c927538bd9e91db2f87e03b87c71da"
+    },
+    {
+      "path": "imports/textbundle/Bear Features.textbundle",
+      "tests": "TextBundle using Bear's own Markdown: #tags (nested and multi-word), ==highlights==, to-dos, [[wiki links]], a table, a footnote and a hard line break. No images.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 996,
+      "sha256": "96755a691fb75f21246a8cfd0119d83803c50a58f5d96d9d87c4abbba6ad471d"
+    },
+    {
+      "path": "imports/textbundle/Bear Features.textpack",
+      "tests": "The same note as a TextPack.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 949,
+      "sha256": "fadfc7d594f8ade399e7a6993469f96b92f801fb20871c977c7d94e87387d5b9"
+    },
+    {
+      "path": "imports/textbundle/Garden Plan.textbundle",
+      "tests": "TextBundle with awkward file names (spaces, brackets, an accent, an en dash, an emoji), a PDF and a CSV attachment, links written with angle brackets and in %-encoded form, and a link to a missing image that should be reported.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 44717,
+      "sha256": "fa8e44fe17c73e30e930be6364526fcffa2757193f08b7e934e7fbef7f8f9f68"
+    },
+    {
+      "path": "imports/textbundle/Garden Plan.textpack",
+      "tests": "The same note as a TextPack.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 24877,
+      "sha256": "03612d3df7aa563db764b2446888ade5993464d54f781f2a4148774aa58ba5a9"
+    },
+    {
+      "path": "imports/textbundle/Odd Names.textpack",
+      "tests": "TextPack only: picture names with ? and :, which Windows can't use for files. Converting must rename them and update the links.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 5143,
+      "sha256": "96f8c8fe00e222939690fd36b4ba68bf970268d4c7576b6d846830dcbf2b3fe2"
+    },
+    {
       "path": "imports/epub/joseph-conrad_short-fiction.epub",
       "tests": "EPUB import: a large, well-formed EPUB 3 book.",
       "source": "Standard Ebooks (standardebooks.org), CC0; texts public domain in the US",
