@@ -1,0 +1,11 @@
+*.mdz binary
+*.epub binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.sh text eol=lf
+# Test file bytes are checked by SHA-256 (files.json); never convert line endings.
+formatting/** -text
+links/** -text
+everyday/** -text
+merge/make-merge-demo.py -text

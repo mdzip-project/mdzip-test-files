@@ -1,0 +1,3 @@
+{
+  "note": "Clicking the JSON data link should open this in whatever VS Code's default editor/app for .json is — not forced into MDZip's preview, unlike a .md target."
+}

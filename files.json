@@ -1,0 +1,264 @@
+{
+  "description": "MDZip test files. sha256 and size are filled in by tools/update.py.",
+  "files": [
+    {
+      "path": "formatting/formatting-showcase.md",
+      "tests": "Every Markdown construct, each with a note on the expected rendering. Includes a deliberately missing image.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 7731,
+      "sha256": "e31f0b02edd5b61ed1a23d19ab67302bcfd0931d3ef8e349cb81584bddfba506"
+    },
+    {
+      "path": "formatting/formatting-showcase.mdz",
+      "tests": "The same document packed as an .mdz.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 3905,
+      "sha256": "afa27125e29dd517d7bf8a595c93d50c21f776084089ec1e1c0a8e28cfa3e03a"
+    },
+    {
+      "path": "formatting/front-matter.md",
+      "tests": "YAML front matter at the top of a Markdown file.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 2944,
+      "sha256": "021cc5821ceb383813771a612bddad63d3d9b502d2ff7d3b5469d2677dc1d7c9"
+    },
+    {
+      "path": "formatting/front-matter.mdz",
+      "tests": "The same document in an .mdz, with README.md and AGENTS.md support files.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 5671,
+      "sha256": "58c68745535e88922c39d400e6dac0d2acc540face77ee7c92060a621f736aa5"
+    },
+    {
+      "path": "links/link-navigation-test/main.md",
+      "tests": "Links to a heading, another note, a JSON file and a folder, from loose .md files. Open main.md and follow the steps.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 2308,
+      "sha256": "9e928d3e070ead7f608e2b46e77c305399f28ca8f1c61865176950e935273e5a"
+    },
+    {
+      "path": "links/link-navigation-test/other-note.md",
+      "tests": "Link target for main.md.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 195,
+      "sha256": "bfb00f9f4bfe6d7bba88636a0500e79ff40f3ada99d0c4013da4b0888e0ec863"
+    },
+    {
+      "path": "links/link-navigation-test/data.json",
+      "tests": "JSON link target for main.md.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 173,
+      "sha256": "021820da2ace1ea28edead71147fc7bf7f62a85b8042b3ec40d83ebc47c81a2e"
+    },
+    {
+      "path": "links/link-navigation-test/subfolder/placeholder.txt",
+      "tests": "Folder link target for main.md.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 37,
+      "sha256": "0c63ed8b6a3b96ada681006cb8e6ffd3ae3466220c46ca1e0de1240c787e2d31"
+    },
+    {
+      "path": "links/svg-links-test.mdz",
+      "tests": "Links inside SVG images, an SVG with script (must not run), and a 1.2 MB draw.io SVG.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 866489,
+      "sha256": "ee412589ec0f90dad24d81b1ca80a3e243c33b115f217989694e0633d391daa6"
+    },
+    {
+      "path": "everyday/agile-story.mdz",
+      "tests": "A fill-in template: task lists, hard line breaks, AGENTS.md.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 3823,
+      "sha256": "bbb61bd58b154c0247686e79c4ca7e228218a842485fe7b28eab48fea24c310b"
+    },
+    {
+      "path": "everyday/developer-guide.mdz",
+      "tests": "A long real document with code blocks, tables and a logo image.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 15254,
+      "sha256": "b6e49e3d9af91dc703fe4d81c6b071e310f5a7f1953d5dfee5dd8f0a6ca04a05"
+    },
+    {
+      "path": "everyday/my-archive.mdz",
+      "tests": "draw.io diagrams (.drawio and .drawio.svg), an empty folder entry and a file name with a space.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 7767,
+      "sha256": "eea5776de617acdb49eb83b45eb37f8988f3754d2fc4cdd64537d96c1fd383a1"
+    },
+    {
+      "path": "everyday/pasted-image.mdz",
+      "tests": "A document with one pasted screenshot, as made by converting a .md file to .mdz.",
+      "source": "Kyle White (MDZip project), CC0; the screenshot shows app icons owned by their makers",
+      "license": "CC0-1.0 (text only)",
+      "size": 13528,
+      "sha256": "b054554d332bd8f2c178b0170b6f8e5e9a7667975843b92ce7137ae3e543c993"
+    },
+    {
+      "path": "everyday/trip-plan.mdz",
+      "tests": "Two linked documents and an SVG image.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 5121,
+      "sha256": "d8bc92c91475c72870e9aa928e6eaebbc9e3bae774a341fb3b428da25ae1bb35"
+    },
+    {
+      "path": "everyday/letter/Letter.mdz",
+      "tests": "A letter with a styles/ folder (reference.docx, CSS, letterhead picture) for printing and Word export.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 99604,
+      "sha256": "aa963462452329a37f619f4d9220033d0b5f8610b2c8cc493016322a89637ac9"
+    },
+    {
+      "path": "everyday/letter/Letter - Studio print.pdf",
+      "tests": "Letter.mdz printed from MDZip Studio, for comparison.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 124280,
+      "sha256": "bef78c4367b6fb071f8f99edd6294b63c241b18498d58e7a4b289f5ff1796e4d"
+    },
+    {
+      "path": "everyday/letter/Letter - Word export.pdf",
+      "tests": "Letter.mdz exported to Word and saved as PDF, for comparison.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 116086,
+      "sha256": "b155a52b0aea38eaccf5da140108e26cfa93bdf31094020eb26dc15290d600b8"
+    },
+    {
+      "path": "everyday/letter/letterhead.docx",
+      "tests": "The Pandoc reference document with the letterhead, built by make_template.py.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 54779,
+      "sha256": "baf7ba1c7f189d3749d21a6bfba0dc2b8633a297b4dc686fa56855e4d7506434"
+    },
+    {
+      "path": "everyday/letter/letterhead.png",
+      "tests": "The letterhead picture.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 45078,
+      "sha256": "db630f967d865c455aba7e26321a0b252cfc9139402c0350f5ef844959efab1e"
+    },
+    {
+      "path": "everyday/letter/make_template.py",
+      "tests": "Builds letterhead.docx.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 7138,
+      "sha256": "26841398c4457b60dec81b56e767bc8ef6edc288e566ca52a29f76bfbc498ef2"
+    },
+    {
+      "path": "exports/google-voice-alex-rivera.mdz",
+      "tests": "Output of the Google Voice Chat Exporter: HTML layout, avatars and photos. Made-up person and pictures.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 62776,
+      "sha256": "b8f652461d15cb4eece0f02be3502592d00e08f0dade719abddb77c08d479b9a"
+    },
+    {
+      "path": "merge/make-merge-demo.py",
+      "tests": "Builds a Git repository stopped mid-merge, with every kind of .mdz merge conflict. See merge/README.md.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 13913,
+      "sha256": "c4e1eea87b5ffbb93424d60ce879c511eb3ffbec460745d40b5f4298e93c2945"
+    },
+    {
+      "path": "edge-cases/read-only/ro_btn.mdz",
+      "tests": "Read-only copy of savetest.mdz. Saving must not silently fail or overwrite it; the app should say it is read-only or offer Save As. Run the script in this folder after cloning to make it read-only.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 148,
+      "sha256": "2d27c8816527a28113fb6ea2693c8b3bfb6a4a6c6fa8bb1432808a1234cf6f6f"
+    },
+    {
+      "path": "edge-cases/read-only/ro_saveas.mdz",
+      "tests": "Read-only copy of savetest.mdz. Saving must not silently fail or overwrite it; the app should say it is read-only or offer Save As. Run the script in this folder after cloning to make it read-only.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 148,
+      "sha256": "2d27c8816527a28113fb6ea2693c8b3bfb6a4a6c6fa8bb1432808a1234cf6f6f"
+    },
+    {
+      "path": "edge-cases/read-only/ro_title.mdz",
+      "tests": "Read-only copy of savetest.mdz. Saving must not silently fail or overwrite it; the app should say it is read-only or offer Save As. Run the script in this folder after cloning to make it read-only.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 148,
+      "sha256": "2d27c8816527a28113fb6ea2693c8b3bfb6a4a6c6fa8bb1432808a1234cf6f6f"
+    },
+    {
+      "path": "edge-cases/read-only/savetest.mdz",
+      "tests": "A one-file archive with no manifest, writable, for comparison with the read-only copies. Its heading is escaped (\\# Hi there), so it shows as text.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 148,
+      "sha256": "2d27c8816527a28113fb6ea2693c8b3bfb6a4a6c6fa8bb1432808a1234cf6f6f"
+    },
+    {
+      "path": "imports/wflixu/test-rust.mdz",
+      "tests": "An .mdz in the wflixu/mdz format (a different format with the same extension).",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 642,
+      "sha256": "fdd9d491152a02db87e50a8e336b610df75586d04349fe99b82957a991b1c295"
+    },
+    {
+      "path": "imports/epub/joseph-conrad_short-fiction.epub",
+      "tests": "EPUB import: a large, well-formed EPUB 3 book.",
+      "source": "Standard Ebooks (standardebooks.org), CC0; texts public domain in the US",
+      "license": "CC0-1.0",
+      "size": 1544603,
+      "sha256": "211d720ea7a59505616e0926d602f7a4ade9acdf2396edb75b65024b0992197e"
+    },
+    {
+      "path": "apps/solomd/fileinfoentry.mdz",
+      "tests": "An archive written by SoloMD, with 9 pasted images.",
+      "source": "Kyle White (MDZip project), CC0; the images are logos and icons owned by their makers",
+      "license": "CC0-1.0 (text only)",
+      "size": 20183,
+      "sha256": "e15b4b1180a7dd5ce37a4789962f6edf7fbc77eca7f0027ee9368224d2d1c849"
+    },
+    {
+      "path": "apps/solomd/export-note.mdz",
+      "tests": "A note exported by SoloMD with an image.",
+      "source": "Kyle White (MDZip project), CC0; the image is the Obsidian logo",
+      "license": "CC0-1.0 (text only)",
+      "size": 6143,
+      "sha256": "bc05b576833018f87ca82e46b43cb30ba4a374dc0facecea186d7abebc6e361c"
+    },
+    {
+      "path": "apps/solomd/keep-on-save.mdz",
+      "tests": "The mdzip-spec keep-on-save sample after an edit and save in SoloMD.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 2000,
+      "sha256": "b296e7fff25845aeb09e3835ea494f93a9cfe6406ce41a2962258ce54c0d0484"
+    }
+  ],
+  "downloads": [
+    {
+      "path": "large/books.mdz",
+      "url": "https://github.com/mdzip-project/mdzip-test-files/releases/download/v1/books.mdz",
+      "tests": "Project mode with 1,128 entries and 129 MB: opening, listing and searching large archives; accented and apostrophe file names.",
+      "source": "Texts from github.com/mlschmitt/classic-books-markdown (public domain in the US); covers from Standard Ebooks (CC0)",
+      "license": "Public domain in the US",
+      "size": 129844808,
+      "sha256": "b350e55f747de4ba158b967f89705746fb6155c7bc7c71b6460b94e25f3a6cb1"
+    }
+  ]
+}
