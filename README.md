@@ -27,6 +27,8 @@ Clone the repository, or download single files from the table below. [`files.jso
 | [`links/link-navigation-test/data.json`](links/link-navigation-test/data.json) | 173 bytes | JSON link target for main.md. | Kyle White (MDZip project), CC0 |
 | [`links/link-navigation-test/subfolder/placeholder.txt`](links/link-navigation-test/subfolder/placeholder.txt) | 37 bytes | Folder link target for main.md. | Kyle White (MDZip project), CC0 |
 | [`links/svg-links-test.mdz`](links/svg-links-test.mdz) | 866.5 KB | Links inside SVG images, an SVG with script (must not run), and a 1.2 MB draw.io SVG. | Kyle White (MDZip project), CC0 |
+| [`links/web-images/web-images.md`](links/web-images/web-images.md) | 3.5 KB | Images on the web, for testing an app's offer to download them into the file: 8 offered and 1 status badge; 4 download (Markdown, repeated, HTML, reference-style SVG, linked behind a redirect) and 4 fail (404, not an image, http, localhost). Each case says what to expect. Needs an internet connection. | Kyle White (MDZip project), CC0 |
+| [`links/web-images/web-images.mdz`](links/web-images/web-images.mdz) | 2.0 KB | The same document packed as an .mdz, for Download Web Images. | Kyle White (MDZip project), CC0 |
 | [`everyday/agile-story.mdz`](everyday/agile-story.mdz) | 3.8 KB | A fill-in template: task lists, hard line breaks, AGENTS.md. | Kyle White (MDZip project), CC0 |
 | [`everyday/developer-guide.mdz`](everyday/developer-guide.mdz) | 15.3 KB | A long real document with code blocks, tables and a logo image. | Kyle White (MDZip project), CC0 |
 | [`everyday/my-archive.mdz`](everyday/my-archive.mdz) | 7.8 KB | draw.io diagrams (.drawio and .drawio.svg), an empty folder entry and a file name with a space. | Kyle White (MDZip project), CC0 |
