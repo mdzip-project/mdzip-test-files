@@ -74,6 +74,22 @@
       "sha256": "ee412589ec0f90dad24d81b1ca80a3e243c33b115f217989694e0633d391daa6"
     },
     {
+      "path": "links/web-images/web-images.md",
+      "tests": "Images on the web, for testing an app's offer to download them into the file: 8 offered and 1 status badge; 4 download (Markdown, repeated, HTML, reference-style SVG, linked behind a redirect) and 4 fail (404, not an image, http, localhost). Each case says what to expect. Needs an internet connection.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 3514,
+      "sha256": "b415c5f87bfb77fb8f4e5f5e548ef8db8b1e8a0582a67f9bcff7c71a03c678ec"
+    },
+    {
+      "path": "links/web-images/web-images.mdz",
+      "tests": "The same document packed as an .mdz, for Download Web Images.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 2043,
+      "sha256": "9f74f327cd15ff22997ef0f93c51c6df5f51e0ce7afe9caebe4da6b759cd8d65"
+    },
+    {
       "path": "everyday/agile-story.mdz",
       "tests": "A fill-in template: task lists, hard line breaks, AGENTS.md.",
       "source": "Kyle White (MDZip project), CC0",
