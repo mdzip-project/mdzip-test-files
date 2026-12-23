@@ -34,6 +34,70 @@
       "sha256": "58c68745535e88922c39d400e6dac0d2acc540face77ee7c92060a621f736aa5"
     },
     {
+      "path": "formatting/markdown-extensions/sample.markdown",
+      "tests": "A Markdown file with the extension .markdown, with a picture next to it. Should show like a .md file. The others in this folder use the rest of the extensions PowerToys' Markdown previewer handles.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 399,
+      "sha256": "35ac9cdba8b97110278c26ab8622b5f81d7b93750f1fa69837c892fd890596e6"
+    },
+    {
+      "path": "formatting/markdown-extensions/sample.mdown",
+      "tests": "A Markdown file with the extension .mdown, with a picture next to it. Should show like a .md file.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 390,
+      "sha256": "3b88afe06f3e496cc3f7f740011cbf4cc09634e54b72a311305b58ec1c365416"
+    },
+    {
+      "path": "formatting/markdown-extensions/sample.mkdn",
+      "tests": "A Markdown file with the extension .mkdn, with a picture next to it. Should show like a .md file.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 387,
+      "sha256": "d0edda83dd4f47c971442d31a0510650f95e578b1edccde175652bb823c96941"
+    },
+    {
+      "path": "formatting/markdown-extensions/sample.mkd",
+      "tests": "A Markdown file with the extension .mkd, with a picture next to it. Should show like a .md file.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 384,
+      "sha256": "48a12fb767df6db5e1b2b3294ec879dd99e19d07109d9c64c1343400f24aac40"
+    },
+    {
+      "path": "formatting/markdown-extensions/sample.mdwn",
+      "tests": "A Markdown file with the extension .mdwn, with a picture next to it. Should show like a .md file.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 387,
+      "sha256": "070e9c7ea7c38a07b95962e1843d04939dbf4978a3aff41d5029d9dad93cfc1d"
+    },
+    {
+      "path": "formatting/markdown-extensions/sample.mdtxt",
+      "tests": "A Markdown file with the extension .mdtxt, with a picture next to it. Should show like a .md file.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 390,
+      "sha256": "9d1b6d525fb2e05ef866065d0fcb4c04dba584bd509e06ee9d8881fd11111713"
+    },
+    {
+      "path": "formatting/markdown-extensions/sample.mdtext",
+      "tests": "A Markdown file with the extension .mdtext, with a picture next to it. Should show like a .md file.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 393,
+      "sha256": "0f14a49abd0fe7fc244b24117764f837231859801d58a6d508ebf583abdb029e"
+    },
+    {
+      "path": "formatting/markdown-extensions/loaf.png",
+      "tests": "Picture shown by every sample in this folder.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 4790,
+      "sha256": "e71866cfa02c534935c3d36beb51b84d67abdd8429d6d1f4c3995feaa76bc9ab"
+    },
+    {
       "path": "links/link-navigation-test/main.md",
       "tests": "Links to a heading, another note, a JSON file and a folder, from loose .md files. Open main.md and follow the steps.",
       "source": "Kyle White (MDZip project), CC0",
