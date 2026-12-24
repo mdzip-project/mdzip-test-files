@@ -22,7 +22,7 @@ NOT_TEST_FILES = {
     'edge-cases/read-only/make-read-only.ps1', 'edge-cases/read-only/make-read-only.sh',
     'imports/textbundle/make-textbundles.py',
 }
-IGNORED_DIRS = {'.git', 'merge-demo', '.merge-demo-src', '__pycache__'}
+IGNORED_DIRS = {'.git', '.vs', 'merge-demo', '.merge-demo-src', '__pycache__'}
 
 
 # Folders that are one document, such as a TextBundle, are listed as a single entry.
