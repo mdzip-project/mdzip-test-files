@@ -98,6 +98,22 @@
       "sha256": "e71866cfa02c534935c3d36beb51b84d67abdd8429d6d1f4c3995feaa76bc9ab"
     },
     {
+      "path": "formatting/math/math-showcase.md",
+      "tests": "LaTeX math, one case at a time, each with what to expect: $…$, $$…$$ and math blocks, layouts, symbols, formulas in headings, lists and tables, prices and variables that must stay text, a formula wider than the page, mistakes, and formulas that try to add a link or picture or run forever.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 4467,
+      "sha256": "14e3ddbaa9becd85539e72512c6bf7be93003e046662fb0b2743357540ec4c64"
+    },
+    {
+      "path": "formatting/math/math-showcase.mdz",
+      "tests": "The same document packed as an .mdz.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 2818,
+      "sha256": "5fcc43919782f860c241d9b601d46466d74824bbc8c88b6ccd572160d8a05bb1"
+    },
+    {
       "path": "links/link-navigation-test/main.md",
       "tests": "Links to a heading, another note, a JSON file and a folder, from loose .md files. Open main.md and follow the steps.",
       "source": "Kyle White (MDZip project), CC0",
@@ -168,6 +184,14 @@
       "license": "CC0-1.0",
       "size": 15254,
       "sha256": "b6e49e3d9af91dc703fe4d81c6b071e310f5a7f1953d5dfee5dd8f0a6ca04a05"
+    },
+    {
+      "path": "everyday/pendulum-lab.mdz",
+      "tests": "A short lab report with math: formulas in the text, a table and a list, an SVG picture, prices in dollars, and a link to a second document with the derivation.",
+      "source": "Kyle White (MDZip project), CC0",
+      "license": "CC0-1.0",
+      "size": 2704,
+      "sha256": "ccee18b8431967680e867afa32fbc8a798ca3b75d909da4582acd11fe7e86fa2"
     },
     {
       "path": "everyday/my-archive.mdz",

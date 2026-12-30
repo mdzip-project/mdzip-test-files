@@ -30,6 +30,8 @@ Clone the repository, or download single files from the table below. [`files.jso
 | [`formatting/markdown-extensions/sample.mdtxt`](formatting/markdown-extensions/sample.mdtxt) | 390 bytes | A Markdown file with the extension .mdtxt, with a picture next to it. Should show like a .md file. | Kyle White (MDZip project), CC0 |
 | [`formatting/markdown-extensions/sample.mdtext`](formatting/markdown-extensions/sample.mdtext) | 393 bytes | A Markdown file with the extension .mdtext, with a picture next to it. Should show like a .md file. | Kyle White (MDZip project), CC0 |
 | [`formatting/markdown-extensions/loaf.png`](formatting/markdown-extensions/loaf.png) | 4.8 KB | Picture shown by every sample in this folder. | Kyle White (MDZip project), CC0 |
+| [`formatting/math/math-showcase.md`](formatting/math/math-showcase.md) | 4.5 KB | LaTeX math, one case at a time, each with what to expect: $…$, $$…$$ and math blocks, layouts, symbols, formulas in headings, lists and tables, prices and variables that must stay text, a formula wider than the page, mistakes, and formulas that try to add a link or picture or run forever. | Kyle White (MDZip project), CC0 |
+| [`formatting/math/math-showcase.mdz`](formatting/math/math-showcase.mdz) | 2.8 KB | The same document packed as an .mdz. | Kyle White (MDZip project), CC0 |
 | [`links/link-navigation-test/main.md`](links/link-navigation-test/main.md) | 2.3 KB | Links to a heading, another note, a JSON file and a folder, from loose .md files. Open main.md and follow the steps. | Kyle White (MDZip project), CC0 |
 | [`links/link-navigation-test/other-note.md`](links/link-navigation-test/other-note.md) | 195 bytes | Link target for main.md. | Kyle White (MDZip project), CC0 |
 | [`links/link-navigation-test/data.json`](links/link-navigation-test/data.json) | 173 bytes | JSON link target for main.md. | Kyle White (MDZip project), CC0 |
@@ -39,6 +41,7 @@ Clone the repository, or download single files from the table below. [`files.jso
 | [`links/web-images/web-images.mdz`](links/web-images/web-images.mdz) | 2.0 KB | The same document packed as an .mdz, for Download Web Images. | Kyle White (MDZip project), CC0 |
 | [`everyday/agile-story.mdz`](everyday/agile-story.mdz) | 3.8 KB | A fill-in template: task lists, hard line breaks, AGENTS.md. | Kyle White (MDZip project), CC0 |
 | [`everyday/developer-guide.mdz`](everyday/developer-guide.mdz) | 15.3 KB | A long real document with code blocks, tables and a logo image. | Kyle White (MDZip project), CC0 |
+| [`everyday/pendulum-lab.mdz`](everyday/pendulum-lab.mdz) | 2.7 KB | A short lab report with math: formulas in the text, a table and a list, an SVG picture, prices in dollars, and a link to a second document with the derivation. | Kyle White (MDZip project), CC0 |
 | [`everyday/my-archive.mdz`](everyday/my-archive.mdz) | 7.8 KB | draw.io diagrams (.drawio and .drawio.svg), an empty folder entry and a file name with a space. | Kyle White (MDZip project), CC0 |
 | [`everyday/pasted-image.mdz`](everyday/pasted-image.mdz) | 13.5 KB | A document with one pasted screenshot, as made by converting a .md file to .mdz. | Kyle White (MDZip project), CC0; the screenshot shows app icons owned by their makers |
 | [`everyday/trip-plan.mdz`](everyday/trip-plan.mdz) | 5.1 KB | Two linked documents and an SVG image. | Kyle White (MDZip project), CC0 |
